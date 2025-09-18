@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Bob</title>
+</head>
+<body>
+<!--Ponemos el titulo -->
+
+<h1>Hamburgesas Bob</h1>
+<!--Agregamos el boton para las Hamburgesas  -->
+
+<button onclick="Hamburgesas()">Es aqui! LLega a BURGER TOWN </button>
+<!--Agregamos el otro mensaje para verlo en la terminal -->
+<button onclick="mensajeSecreto()">BURGER TOWN!</button>
+
+<!--Ponemos el script para ver el mensaje  -->
+
+<script>
+ function alertaHamburguesa() {
+      alert("ES HORA DE UNA HAMBURGUESA");
+    }
+
+    function mensajeSecreto() {
+      console.log("Alguien hizo clic en BURGER TOWN!");
+    }
+    let contador = 0;
+    function IncrementarContador(){
+contador ++;
+
+document.getElementById(`contador`).textContent = contador;
+console.log(`llevas `+ contador `Hamburgesas`);
+
+    }
+
+ if (contador === 5){
+
+alert(`¡Has echo click 5 veces! ganaste una hamburgesa gratis`)
+}
+
+
+</script>
+
+<br>
+<hr>
+<br>
+
+ <h2 id="titulo">¡HAMBURGUESA!</h2>
+  <img src="imagen/hamburgesa.jpg" alt="Hamburguesa deliciosa" width="300">
+<br>
+  <button ondblclick="ARROZ">¡¡¡ARROZ!!!</button>
+  <p onclick="cambiarColor()">¡¡¡ARROZ!!!</p>
+
+  <script>
+    function cambiarColor() {
+      document.getElementById("titulo").style.color = "red";
+    }
+  </script>
+
+
+
+
+
+    
+</body>
+</html>
